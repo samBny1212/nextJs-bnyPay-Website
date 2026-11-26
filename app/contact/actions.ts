@@ -6,7 +6,7 @@ import { parseTopic } from "@/lib/content";
 import { EMAIL_ERROR_COOKIE, REFERENCE_COOKIE } from "@/lib/enquiry/constants";
 import { notifyEnquiry } from "@/lib/enquiry/notifier";
 import { allowEnquiry } from "@/lib/enquiry/rate-limit";
-import { saveEnquiry } from "@/lib/enquiry/store";
+import { newReference, saveEnquiry } from "@/lib/enquiry/store";
 import { readEnquiry, validateEnquiry, type EnquiryValues, type FieldErrors } from "@/lib/enquiry/validation";
 
 export interface ContactFormState {
@@ -49,19 +49,7 @@ export async function submitEnquiry(prev: ContactFormState, form: FormData): Pro
     consent: true as const,
   };
 
-  let reference: string;
-  try {
-    reference = await saveEnquiry(enquiry);
-  } catch (err) {
-    console.error("Failed to store contact enquiry", err);
-    return {
-      values,
-      errors,
-      version,
-      formError: "Sorry, we couldn't save your enquiry just now. Nothing was sent. Please try again in a few minutes, or email us instead.",
-    };
-  }
-
+  const reference = newReference();
   const jar = await cookies();
   const cookieOptions = {
     httpOnly: true,
@@ -71,15 +59,35 @@ export async function submitEnquiry(prev: ContactFormState, form: FormData): Pro
     maxAge: 60 * 10,
   };
 
+  // Keep a copy on disk where the host allows it. A storage problem (read-only disk, unwritable volume)
+  // must never stop the email to the sales team, which is how enquiries actually reach people.
+  let stored = false;
   try {
-    await notifyEnquiry(reference, enquiry);
+    await saveEnquiry(reference, enquiry);
+    stored = true;
   } catch (err) {
-    // The enquiry is already stored, so the visitor still gets their reference.
+    console.error(`Failed to store enquiry ${reference}; sending it by email only`, err);
+  }
+
+  let emailed = false;
+  try {
+    emailed = await notifyEnquiry(reference, enquiry);
+  } catch (err) {
     console.error(`Failed to email enquiry ${reference}`, err);
     // Only shown in the developer note on the thank-you page.
     if (process.env.NODE_ENV === "development") {
       jar.set(EMAIL_ERROR_COOKIE, err instanceof Error ? err.message.slice(0, 300) : String(err), cookieOptions);
     }
+  }
+
+  // Only when the enquiry was neither saved nor emailed has it really been lost.
+  if (!stored && !emailed) {
+    return {
+      values,
+      errors,
+      version,
+      formError: "Sorry, we couldn't save your enquiry just now. Nothing was sent. Please try again in a few minutes, or email us instead.",
+    };
   }
 
   jar.set(REFERENCE_COOKIE, reference, cookieOptions);

@@ -46,12 +46,15 @@ function utcStamp(d: Date) {
   return `${p(d.getUTCDate())} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())} UTC`;
 }
 
-/** Emails a stored enquiry to the sales team, with Reply-To set to the visitor. */
-export async function notifyEnquiry(reference: string, enquiry: ValidEnquiry): Promise<void> {
+/**
+ * Emails an enquiry to the sales team, with Reply-To set to the visitor.
+ * Returns false when SMTP is not configured; throws when sending fails.
+ */
+export async function notifyEnquiry(reference: string, enquiry: ValidEnquiry): Promise<boolean> {
   const o = smtpOptions();
   if (!o.host.trim() || !o.fromAddress.trim()) {
-    console.warn(`SMTP is not configured; enquiry ${reference} was stored but not emailed`);
-    return;
+    console.warn(`SMTP is not configured (SMTP_HOST / SMTP_FROM_ADDRESS); enquiry ${reference} was not emailed`);
+    return false;
   }
 
   const topic = topicLabel(enquiry.topic);
@@ -94,4 +97,5 @@ export async function notifyEnquiry(reference: string, enquiry: ValidEnquiry): P
     text: body,
   });
   console.info(`Emailed enquiry ${reference} to ${o.enquiryRecipient}`);
+  return true;
 }
