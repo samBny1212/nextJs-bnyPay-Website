@@ -1,0 +1,24 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets: never commit. .env.example is the template and stays in git.
+.env
+.env.*
+!.env.example
+
+# Customer enquiries (personal data) saved at runtime
+/App_Data/
+
+# Logs / OS / IDE
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel/
