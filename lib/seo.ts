@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import { absoluteUrl, siteConfig } from "./site-config";
 import { BrandName, Cin, LegalEntity, SupportEmail, type BreadcrumbItem } from "./content";
 
-export const DEFAULT_TITLE = "BNYPay — Payments, collections and payouts for businesses";
+export const DEFAULT_TITLE = "Windype — Payments, collections and payouts for businesses";
 export const DEFAULT_DESCRIPTION =
-  "BNYPay helps businesses accept payments, collect through virtual accounts, send payouts, share payment links and set up UPI mandates.";
+  "Windype helps businesses accept payments, collect through virtual accounts, send payouts, share payment links and set up UPI mandates.";
 export const OG_IMAGE = "/img/brand/icon-512.png";
 
 interface PageMetaInput {
-  /** Page title without the " | BNYPay" suffix. Omit for the home page. */
+  /** Page title without the " | Windype" suffix. Omit for the home page. */
   title?: string;
   description?: string;
   /** Canonical path, e.g. "/about". */
@@ -41,7 +41,7 @@ export function pageMetadata({ title, description, path, noIndex }: PageMetaInpu
       description: desc,
       url: canonical,
       locale: "en_IN",
-      images: [{ url: absoluteUrl(OG_IMAGE), width: 512, height: 512, alt: "BNYPay logo" }],
+      images: [{ url: absoluteUrl(OG_IMAGE), width: 512, height: 512, alt: "Windype logo" }],
     },
     twitter: {
       card: "summary",
@@ -67,7 +67,7 @@ export function organizationJsonLd() {
         name: BrandName,
         legalName: LegalEntity,
         url: absoluteUrl("/"),
-        logo: { "@type": "ImageObject", url: absoluteUrl("/img/brand/bnypay-logo.png"), width: 751, height: 158 },
+        logo: { "@type": "ImageObject", url: absoluteUrl("/img/brand/windype-logo.svg"), width: 800, height: 158 },
         image: absoluteUrl(OG_IMAGE),
         email: SupportEmail,
         foundingDate: "2023",

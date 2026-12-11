@@ -9,7 +9,7 @@ import { Capabilities, HomeFaqs, Products, TONES, TrustPillars, UseCaseSlides, f
 import { DEFAULT_TITLE, pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const DESCRIPTION =
-  "BNYPay helps businesses accept payments, collect through virtual accounts, send payouts, share payment links and set up UPI mandates — with a clear, step-by-step merchant onboarding journey.";
+  "Windype helps businesses accept payments, collect through virtual accounts, send payouts, share payment links and set up UPI mandates — with a clear, step-by-step merchant onboarding journey.";
 
 export const metadata = pageMetadata({ description: DESCRIPTION, path: "/" });
 
@@ -45,7 +45,7 @@ export default function HomePage() {
               <span className="hw" style={v({ "--w": 4 })}>out</span>{" "}
               <span className="hw text-gradient hero__with" style={v({ "--w": 5 })}>with</span>{" "}
               <span className="hw text-gradient hero__brand" style={v({ "--w": 6 })}>
-                BNYPay
+                Windype
                 <svg className="hero__swoosh" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
                   <path d="M4 17 C 70 6, 150 4, 296 12" pathLength={1} />
                 </svg>
@@ -150,7 +150,7 @@ export default function HomePage() {
       </section>
 
       {/* ============================================================ Trust strip */}
-      <section className="trust-strip" aria-label="What BNYPay offers">
+      <section className="trust-strip" aria-label="What Windype offers">
         <div className="container">
           <ul className="trust-strip__inner" style={{ listStyle: "none", margin: 0, padding: 0 }}>
             <li className="trust-item" data-reveal="" style={v({ "--d": 0 })}>
@@ -163,7 +163,7 @@ export default function HomePage() {
             </li>
             <li className="trust-item" data-reveal="" style={v({ "--d": 2 })}>
               <Icon name="code" />
-              <div><h3>Integration</h3><p>Developer resources to connect BNYPay to your product.</p></div>
+              <div><h3>Integration</h3><p>Developer resources to connect Windype to your product.</p></div>
             </li>
             <li className="trust-item" data-reveal="" style={v({ "--d": 3 })}>
               <Icon name="headset" />
@@ -183,7 +183,7 @@ export default function HomePage() {
           <div className="section-head section-head--center">
             <p className="eyebrow">Platform</p>
             <h2 id="caps-title">One platform to accept, move and settle money</h2>
-            <p className="lead">The building blocks BNYPay brings together for your business.</p>
+            <p className="lead">The building blocks Windype brings together for your business.</p>
           </div>
           <ul className="caps__grid">
             {Capabilities.map((cap, i) => (
@@ -243,7 +243,7 @@ export default function HomePage() {
           <div className="section-head">
             <p className="eyebrow">Use cases</p>
             <h2 id="usecases-title">Built around how businesses get paid</h2>
-            <p className="lead">Typical scenarios and the BNYPay solutions that fit them. Suitability for your business is confirmed during onboarding.</p>
+            <p className="lead">Typical scenarios and the Windype solutions that fit them. Suitability for your business is confirmed during onboarding.</p>
           </div>
 
           <div className="carousel" data-carousel="">

@@ -7,7 +7,7 @@ import { PageHero } from "@/components/PageHero";
 import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Grievance redressal & escalation";
-const DESCRIPTION = "How to raise a complaint with BNYPay and escalate it if it is not resolved.";
+const DESCRIPTION = "How to raise a complaint with Windype and escalate it if it is not resolved.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/grievance-redressal" });
 
@@ -17,7 +17,7 @@ const H3_STYLE = { fontSize: "var(--fs-h3)" };
 export default function GrievancePage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/grievance-redressal", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/grievance-redressal", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Grievance redressal & escalation"
         lead="If something has gone wrong, tell us. This page explains how to raise a complaint and how to escalate it if you are not satisfied with the response."
@@ -39,7 +39,7 @@ export default function GrievancePage() {
 
           <h2>Who can use this page </h2>
           <p className="muted">
-            Merchants using BNYPay services, and customers who have paid a business through BNYPay, can raise a grievance here. If you paid a business, contacting that business first can often resolve the issue fastest. Whether customers should contact the merchant first is pending confirmation by BNYPay.
+            Merchants using Windype services, and customers who have paid a business through Windype, can raise a grievance here. If you paid a business, contacting that business first can often resolve the issue fastest. Whether customers should contact the merchant first is pending confirmation by Windype.
           </p>
 
           <h2 style={{ marginTop: "var(--s-8)" }}>How to raise a grievance</h2>
@@ -74,7 +74,7 @@ export default function GrievancePage() {
             <li data-reveal="" style={d(3)}>
               <h3>External escalation</h3>
               <p>
-                Our Dispute Resolution and Refund &amp; Return Policy says: “If the customer remains dissatisfied with the response or the reply from BNYPay or the complaint is unresolved post escalations across the three levels mentioned above, then they may directly approach the Reserve Bank of India ombudsman scheme redressal of their complaints”.
+                Our Dispute Resolution and Refund &amp; Return Policy says: “If the customer remains dissatisfied with the response or the reply from Windype or the complaint is unresolved post escalations across the three levels mentioned above, then they may directly approach the Reserve Bank of India ombudsman scheme redressal of their complaints”.
               </p>
               <p>
                 {"The address is available at "}

@@ -9,7 +9,7 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 import { ContactForm } from "./ContactForm";
 
 const TITLE = "Contact sales & support";
-const DESCRIPTION = "Contact BNYPay about becoming a merchant, our payment solutions, integrations or support for an existing account.";
+const DESCRIPTION = "Contact Windype about becoming a merchant, our payment solutions, integrations or support for an existing account.";
 
 // /contact?topic=… variants all share the one canonical /contact URL.
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/contact" });
@@ -20,7 +20,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
 
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/contact", name: `${TITLE} | BNYPay`, description: DESCRIPTION, type: "ContactPage" })} />
+      <JsonLd data={webPageJsonLd({ path: "/contact", name: `${TITLE} | Windype`, description: DESCRIPTION, type: "ContactPage" })} />
       <PageHero
         title="Contact sales & support"
         lead="Tell us about your business and what you need. Our team will get back to you about onboarding, products, integration or support."

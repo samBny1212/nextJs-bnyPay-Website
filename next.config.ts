@@ -57,6 +57,7 @@ const nextConfig: NextConfig = {
       // Policies that live on a dedicated page (a 302 on the original site; permanent now, to avoid duplicates).
       { source: "/policies/prohibited-businesses", destination: "/prohibited-businesses", statusCode: 301 },
       { source: "/policies/regulatory-disclosures", destination: "/regulatory-disclosures", statusCode: 301 },
+      { source: "/solutions/bny-collect", destination: "/solutions/windype-collect", statusCode: 301 },
       // Legal pages of the previous bnypay.in website (linked from the original site's content notes).
       { source: "/terms-conditions", destination: "/policies/merchant-terms", statusCode: 301 },
       { source: "/terms-conditions-2", destination: "/policies/privacy-policy", statusCode: 301 },

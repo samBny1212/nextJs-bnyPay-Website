@@ -7,9 +7,9 @@ import { PageHero } from "@/components/PageHero";
 import { BrandName, LegalEntity, Products } from "@/lib/content";
 import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
-const TITLE = "About BNYPay";
+const TITLE = "About Windype";
 const DESCRIPTION =
-  "BNYPay is a brand of BNY Finserv Pvt Ltd, offering payment acceptance, collections, payouts, payment links and UPI mandates for businesses.";
+  "Windype is a brand of BNY Finserv Pvt Ltd, offering payment acceptance, collections, payouts, payment links and UPI mandates for businesses.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/about" });
 
@@ -18,10 +18,10 @@ const d = (n: number) => ({ "--d": n }) as CSSProperties;
 export default function AboutPage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/about", name: `${TITLE} | BNYPay`, description: DESCRIPTION, type: "AboutPage" })} />
+      <JsonLd data={webPageJsonLd({ path: "/about", name: `${TITLE} | Windype`, description: DESCRIPTION, type: "AboutPage" })} />
       <PageHero
-        title="About BNYPay"
-        lead={`BNYPay is a brand of ${LegalEntity}. We help businesses accept payments, collect funds and pay out.`}
+        title="About Windype"
+        lead={`Windype is a brand of ${LegalEntity}. We help businesses accept payments, collect funds and pay out.`}
         eyebrow="Company"
         breadcrumbs={[{ label: "About" }]}
         icon="building"

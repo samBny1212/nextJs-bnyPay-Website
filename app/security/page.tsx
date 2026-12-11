@@ -9,16 +9,16 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Security";
 const DESCRIPTION =
-  "How BNYPay protects data and systems: encryption, secure APIs, fraud detection, authentication controls, data retention and business continuity.";
+  "How Windype protects data and systems: encryption, secure APIs, fraud detection, authentication controls, data retention and business continuity.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/security" });
 
 export default function SecurityPage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/security", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/security", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
-        title="Security at BNYPay"
+        title="Security at Windype"
         lead="The safeguards that protect merchant and customer data, our APIs and the systems that keep payments running."
         eyebrow="Trust & security"
         breadcrumbs={[{ label: "Trust, risk & security", url: "/trust-and-security" }, { label: "Security" }]}
@@ -85,7 +85,7 @@ export default function SecurityPage() {
           <div className="card card--flat" data-reveal="">
             <span className="icon-tile icon-tile--violet"><Icon name="search" /></span>
             <h2 id="disclosure-title" style={{ fontSize: "clamp(1.375rem,1.2rem + .8vw,1.75rem)" }}>Found a security issue?</h2>
-            <p>If you believe you&apos;ve found a vulnerability in a BNYPay system, please follow our responsible disclosure process so we can investigate and fix it.</p>
+            <p>If you believe you&apos;ve found a vulnerability in a Windype system, please follow our responsible disclosure process so we can investigate and fix it.</p>
             <div className="card__footer cluster">
               <Link className="link-arrow" href="/policies/responsible-disclosure">
                 Security &amp; Responsible Disclosure <Icon name="arrow-right" className="icon--sm" />

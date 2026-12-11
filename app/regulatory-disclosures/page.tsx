@@ -5,17 +5,17 @@ import { BrandName, LegalEntity } from "@/lib/content";
 import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Regulatory disclosures";
-const DESCRIPTION = "Company registration and regulatory information for BNYPay, a brand of BNY Finserv Pvt Ltd.";
+const DESCRIPTION = "Company registration and regulatory information for Windype, a brand of BNY Finserv Pvt Ltd.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/regulatory-disclosures" });
 
 export default function RegulatoryDisclosuresPage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/regulatory-disclosures", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/regulatory-disclosures", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Regulatory disclosures"
-        lead="Company registration and regulatory information for BNYPay."
+        lead="Company registration and regulatory information for Windype."
         eyebrow="Company"
         breadcrumbs={[{ label: "Compliance & policies", url: "/policies" }, { label: "Regulatory disclosures" }]}
         icon="flag"

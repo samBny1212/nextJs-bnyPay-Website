@@ -11,13 +11,13 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Merchant Onboarding";
 const DESCRIPTION =
-  "The six stages of BNYPay merchant onboarding — merchant registration, KYC submission, risk review, integration and testing, go-live and settlement activation.";
+  "The six stages of Windype merchant onboarding — merchant registration, KYC submission, risk review, integration and testing, go-live and settlement activation.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/merchant-onboarding" });
 
 // High-level only: what a merchant may be asked for at each stage. No risk parameters or rules.
 const ASKED_FOR: Record<number, string> = {
-  1: "Business name, a contact person, what you sell and how you plan to use BNYPay.",
+  1: "Business name, a contact person, what you sell and how you plan to use Windype.",
   2: "Business registration or constitution documents, and identity and address documents for authorised signatories and, where applicable, owners.",
   3: "Your website or app address, product or service descriptions, your published customer policies, and answers to any clarification questions about your business model.",
   4: "Confirmation of the products to activate and a technical contact for integration.",
@@ -38,7 +38,7 @@ const FAQS: FaqItem[] = [
   {
     question: "Can an application be declined?",
     answerHtml:
-      'Yes. Applications are assessed against BNYPay\'s eligibility and risk policies, and not every business can be supported. Check <a href="/prohibited-businesses">business eligibility</a> before you apply.',
+      'Yes. Applications are assessed against Windype\'s eligibility and risk policies, and not every business can be supported. Check <a href="/prohibited-businesses">business eligibility</a> before you apply.',
   },
   {
     question: "What happens after my account is activated?",
@@ -50,10 +50,10 @@ const FAQS: FaqItem[] = [
 export default function OnboardingPage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/merchant-onboarding", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/merchant-onboarding", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Merchant onboarding, step by step"
-        lead="Every BNYPay merchant goes through the same six-stage journey, from merchant registration to settlement activation."
+        lead="Every Windype merchant goes through the same six-stage journey, from merchant registration to settlement activation."
         eyebrow="Merchants"
         breadcrumbs={[{ label: "Merchant onboarding" }]}
         icon="list-check"

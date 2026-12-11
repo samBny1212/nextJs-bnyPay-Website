@@ -12,7 +12,7 @@
 export const ENQUIRY_TOPICS = [
   { value: "BecomeMerchant", label: "Become a merchant" },
   { value: "PaymentSolutions", label: "Payment Solutions" },
-  { value: "BnyCollect", label: "BNY Collect" },
+  { value: "BnyCollect", label: "Windype Collect" },
   { value: "Payouts", label: "Payouts" },
   { value: "VendorPayments", label: "Vendor Payments" },
   { value: "PaymentLinks", label: "Payment Links" },
@@ -104,7 +104,7 @@ export interface SolutionsCarouselSlide {
 
 // ---- Verified company facts ---------------------------------------------------------------------------
 export const LegalEntity = "BNY Finserv Pvt Ltd";
-export const BrandName = "BNYPay";
+export const BrandName = "Windype";
 export const RegisteredOffice =
   "6th Floor, Office No 5A,M3M Urbana Business park  Golf CourseExtension Road, sector 67 ,Gurugram Haryana 122102";
 /** Published on bnypay.in (Contact page and Privacy Policy, "Privacy Compliance Officer"). */
@@ -138,16 +138,16 @@ export const Products: Product[] = [
       {
         question: "Which payment method supported?",
         answerHtml:
-          "The current BNYPay website lists credit cards, debit cards, UPI, net banking and mobile wallets. Which card networks, banks and wallets are available to your business is confirmed during onboarding.",
+          "The current Windype website lists credit cards, debit cards, UPI, net banking and mobile wallets. Which card networks, banks and wallets are available to your business is confirmed during onboarding.",
       },
     ],
   },
   {
-    slug: "bny-collect",
-    name: "BNY Collect",
+    slug: "windype-collect",
+    name: "Windype Collect",
     icon: "bank",
     topic: "BnyCollect",
-    summary: "Collect NEFT, RTGS, IMPS and UPI payments using BNYPay virtual bank accounts and virtual UPI IDs.",
+    summary: "Collect NEFT, RTGS, IMPS and UPI payments using Windype virtual bank accounts and virtual UPI IDs.",
     cardText: "Collect bank transfers and UPI payments through virtual accounts and virtual UPI IDs.",
     categoryExplainer:
       "A virtual account is an account number (or UPI ID) assigned to a specific payer, invoice or purpose. When money arrives, the identifier shows who paid and why, which makes reconciling large numbers of incoming transfers easier.",
@@ -175,7 +175,7 @@ export const Products: Product[] = [
     name: "Payouts",
     icon: "send",
     topic: "Payouts",
-    summary: "Pay your customers and vendors using BNYPay Payouts.",
+    summary: "Pay your customers and vendors using Windype Payouts.",
     cardText: "Send money to customers, vendors and partners from your business.",
     categoryExplainer:
       "Payouts let a business send money out — for example to suppliers, partners or customers — instead of only receiving it.",
@@ -202,7 +202,7 @@ export const Products: Product[] = [
     name: "Vendor Payments",
     icon: "split",
     topic: "VendorPayments",
-    summary: "Manage marketplace transactions, split payments and make payouts with BNYPay.",
+    summary: "Manage marketplace transactions, split payments and make payouts with Windype.",
     cardText: "Handle marketplace transactions, split payments and vendor payouts.",
     categoryExplainer:
       "Marketplaces and platforms often collect one payment from a customer that has to be shared between several sellers or service providers. Split payments divide that money according to agreed rules.",
@@ -220,12 +220,12 @@ export const Products: Product[] = [
     faqs: [
       {
         question: "How are splits configured?",
-        answerHtml: "Split rules and vendor onboarding requirements must be confirmed by BNYPay.",
+        answerHtml: "Split rules and vendor onboarding requirements must be confirmed by Windype.",
       },
       {
         question: "Do vendors need to be verified?",
         answerHtml:
-          "Platforms that move money to third parties generally need to verify those parties. BNYPay's exact requirements are shared during onboarding.",
+          "Platforms that move money to third parties generally need to verify those parties. Windype's exact requirements are shared during onboarding.",
       },
     ],
   },
@@ -253,7 +253,7 @@ export const Products: Product[] = [
       {
         question: "Do I need a website to use payment links?",
         answerHtml:
-          "Payment links can be shared without a checkout on your website. Whether a website is required for onboarding depends on BNYPay's onboarding policy.",
+          "Payment links can be shared without a checkout on your website. Whether a website is required for onboarding depends on Windype's onboarding policy.",
       },
       {
         question: "Can links expire or be partially paid?",
@@ -267,7 +267,7 @@ export const Products: Product[] = [
     name: "UPI Mandates",
     icon: "repeat",
     topic: "UpiMandates",
-    summary: "API solutions from BNYPay for UPI mandates.",
+    summary: "API solutions from Windype for UPI mandates.",
     cardText: "Set up customer-authorised UPI mandates for recurring payments through APIs.",
     categoryExplainer:
       "In India's UPI system, a mandate lets a customer authorise a business, through their UPI app, to collect payments on a schedule or for a defined purpose — for example a monthly subscription — without approving every payment from scratch.",
@@ -286,12 +286,12 @@ export const Products: Product[] = [
       {
         question: "Which mandate types, limits and frequencies are supported?",
         answerHtml:
-          "</span> Supported mandate types, limits and frequencies must be confirmed by BNYPay and must reflect current NPCI rules.",
+          "</span> Supported mandate types, limits and frequencies must be confirmed by Windype and must reflect current NPCI rules.",
       },
       {
         question: "Can customers cancel a mandate?",
         answerHtml:
-          "In the UPI system, customers can generally view and manage their mandates from their UPI app. BNYPay-specific handling is pending confirmation.",
+          "In the UPI system, customers can generally view and manage their mandates from their UPI app. Windype-specific handling is pending confirmation.",
       },
     ],
   },
@@ -305,7 +305,7 @@ export function findProduct(slug: string): Product | undefined {
 export const UseCaseSlides: SolutionsCarouselSlide[] = [
   { title: "Online stores and D2C brands", description: "Take payments at checkout, or send a link when an order is confirmed by phone or chat.", icon: "cart", productSlugs: ["payment-solutions", "payment-links"] },
   { title: "Marketplaces and platforms", description: "Collect from buyers, split proceeds and pay sellers or service providers.", icon: "layers", productSlugs: ["vendor-payments", "payouts"] },
-  { title: "B2B collections", description: "Give customers dedicated account details so incoming bank transfers are easy to identify.", icon: "bank", productSlugs: ["bny-collect"] },
+  { title: "B2B collections", description: "Give customers dedicated account details so incoming bank transfers are easy to identify.", icon: "bank", productSlugs: ["windype-collect"] },
   { title: "Subscriptions and recurring bills", description: "Collect recurring payments after the customer authorises a UPI mandate.", icon: "repeat", productSlugs: ["upi-mandates"] },
   { title: "Selling through chat and social media", description: "Share a payment link in the conversation where the sale happens.", icon: "message", productSlugs: ["payment-links"] },
   { title: "Vendor and partner disbursements", description: "Send payments to suppliers, agents and partners.", icon: "send", productSlugs: ["payouts", "vendor-payments"] },
@@ -321,10 +321,10 @@ export interface OnboardingStage {
 }
 
 export const OnboardingStages: OnboardingStage[] = [
-  { number: 1, title: "Merchant Registration", summary: "Tell us about your business and how you plan to use BNYPay.", detail: "You share basic details such as your business name, contact person, what you sell and how you expect to accept or send payments.", icon: "file" },
+  { number: 1, title: "Merchant Registration", summary: "Tell us about your business and how you plan to use Windype.", detail: "You share basic details such as your business name, contact person, what you sell and how you expect to accept or send payments.", icon: "file" },
   { number: 2, title: "KYC Submission", summary: "You submit KYC/KYB details for the business and the people behind it.", detail: "Know Your Customer (KYC) and Know Your Business (KYB) checks confirm the identity of the business, its authorised signatories and, where applicable, its owners.", icon: "user-check" },
-  { number: 3, title: "Risk Review", summary: "We review what you sell, where you sell it and whether it fits our policies.", detail: "We look at your website or app, product or service descriptions and published customer policies, and assess the application against BNYPay's risk and eligibility policies. This helps protect merchants, their customers and the payment ecosystem.", icon: "radar" },
-  { number: 4, title: "Integration & Testing", summary: "You connect BNYPay to your website or app and check it works.", detail: "Once your application is approved, you integrate the agreed products and check that payments flow as expected before you start accepting payments from customers.", icon: "code" },
+  { number: 3, title: "Risk Review", summary: "We review what you sell, where you sell it and whether it fits our policies.", detail: "We look at your website or app, product or service descriptions and published customer policies, and assess the application against Windype's risk and eligibility policies. This helps protect merchants, their customers and the payment ecosystem.", icon: "radar" },
+  { number: 4, title: "Integration & Testing", summary: "You connect Windype to your website or app and check it works.", detail: "Once your application is approved, you integrate the agreed products and check that payments flow as expected before you start accepting payments from customers.", icon: "code" },
   { number: 5, title: "Go-Live", summary: "Your account is switched on and you start accepting payments.", detail: "After the merchant agreement is accepted and integration is complete, your account is activated and you can go live with the agreed products.", icon: "check-circle" },
   { number: 6, title: "Settlement Activation", summary: "Settlements to your bank account are switched on.", detail: "Settlement of the payments you collect is enabled to your verified bank account, in line with your merchant agreement. Accounts and transactions continue to be reviewed after activation.", icon: "bank" },
 ];
@@ -429,7 +429,7 @@ export const Capabilities: Capability[] = [
   { title: "Settlements", icon: "wallet", text: "Receive the money you collect in your verified bank account.", url: "/pricing#settlements" },
   { title: "Payment Links", icon: "link", text: "Share a link by SMS, email or chat and get paid.", url: "/solutions/payment-links" },
   { title: "Payout APIs", icon: "send", text: "Send payouts to vendors, partners and customers from your own systems.", url: "/solutions/payouts" },
-  { title: "Virtual Accounts", icon: "bank", text: "Give customers dedicated account details so bank transfers are easy to match.", url: "/solutions/bny-collect" },
+  { title: "Virtual Accounts", icon: "bank", text: "Give customers dedicated account details so bank transfers are easy to match.", url: "/solutions/windype-collect" },
 ];
 
 // ---- Compliance & governance areas -----------------------------------------------------------------------
@@ -446,7 +446,7 @@ export interface GovernanceArea {
 export const GovernanceAreas: GovernanceArea[] = [
   { id: "aml", title: "AML Policy", icon: "scale", summary: "Controls to prevent the platform being used for money laundering or terrorist financing.", detail: "Our Anti-Money Laundering (AML) and Countering the Financing of Terrorism (CFT) approach covers customer due diligence, monitoring and the reporting of suspicious activity as required by applicable law.", linkText: "AML/KYC/CFT Policy", linkUrl: "/policies/kyc-kyb" },
   { id: "kyc", title: "KYC Framework", icon: "user-check", summary: "We verify businesses and the people behind them before they go live.", detail: "Know Your Customer (KYC) and Know Your Business (KYB) checks confirm the identity of the business, its authorised signatories and, where applicable, its owners. Information may be refreshed periodically after activation.", linkText: "Merchant onboarding", linkUrl: "/merchant-onboarding" },
-  { id: "information-security", title: "Information Security Standards", icon: "lock", summary: "Safeguards that protect merchant and customer data and our systems.", detail: "We apply security controls covering encryption, access control, monitoring and incident response. Specific certifications and standards are published only after they have been confirmed.", linkText: "Security at BNYPay", linkUrl: "/security" },
+  { id: "information-security", title: "Information Security Standards", icon: "lock", summary: "Safeguards that protect merchant and customer data and our systems.", detail: "We apply security controls covering encryption, access control, monitoring and incident response. Specific certifications and standards are published only after they have been confirmed.", linkText: "Security at Windype", linkUrl: "/security" },
   { id: "privacy", title: "Privacy and Data Protection", icon: "eye", summary: "How we collect, use, store and protect personal information.", detail: "Personal information is handled in line with our Privacy Policy and applicable data protection law, and is used only for the purposes described there.", linkText: "Privacy Policy", linkUrl: "/policies/privacy-policy" },
   { id: "merchant-risk", title: "Merchant Risk Management", icon: "shield", summary: "Businesses are assessed against our risk and eligibility policies.", detail: "We review what a business sells, where it sells it and how it presents itself to customers, and some business types cannot be supported. Merchant accounts continue to be reviewed after go-live.", linkText: "Business eligibility", linkUrl: "/prohibited-businesses" },
   { id: "fraud", title: "Fraud Prevention Controls", icon: "radar", summary: "Controls designed to detect and reduce fraudulent activity.", detail: "Fraud controls help identify suspicious behaviour and reduce its impact on merchants and their customers. We do not publish the details, as that would make them easier to get around.", linkText: "Trust, risk & security", linkUrl: "/trust-and-security#fraud-risk" },
@@ -464,7 +464,7 @@ export interface SecurityArea {
 }
 
 export const SecurityAreas: SecurityArea[] = [
-  { id: "encryption", title: "Data Encryption Standards", icon: "lock", summary: "Sensitive data is protected with encryption in transit and at rest.", detail: "Connections to BNYPay websites and services use HTTPS, so data is encrypted while it travels. Sensitive data is also protected with encryption when it is stored. The specific standards we follow will be listed here once confirmed for publication." },
+  { id: "encryption", title: "Data Encryption Standards", icon: "lock", summary: "Sensitive data is protected with encryption in transit and at rest.", detail: "Connections to Windype websites and services use HTTPS, so data is encrypted while it travels. Sensitive data is also protected with encryption when it is stored. The specific standards we follow will be listed here once confirmed for publication." },
   { id: "api", title: "Secure API Framework", icon: "code", summary: "API access is authenticated and limited to authorised merchants.", detail: "Merchants connect using credentials issued to their account, over encrypted connections. Keep your credentials secret, store them only on your servers, and ask us to rotate them if you think they have been exposed." },
   { id: "fraud-detection", title: "Fraud Detection Mechanisms", icon: "radar", summary: "Activity is screened for signs of fraud and misuse.", detail: "Fraud controls and transaction monitoring help identify suspicious behaviour so it can be investigated and acted on. We do not publish the details, as that would make them easier to get around." },
   { id: "authentication", title: "Authentication Controls", icon: "user-check", summary: "Access to accounts and systems is controlled and limited by role.", detail: "Merchant dashboard access is protected by sign-in credentials, and access to internal systems is restricted to the people who need it for their role." },
@@ -478,7 +478,7 @@ export const Policies: PolicyDoc[] = [
     slug: "merchant-onboarding-policy",
     title: "Merchant Onboarding Policy",
     icon: "file-check",
-    summary: "How BNYPay accepts, verifies and activates merchants.",
+    summary: "How Windype accepts, verifies and activates merchants.",
     status: "Pending",
     approver: "Compliance and Legal",
     expectedSections: ["Scope and purpose", "Eligibility criteria", "Application and verification process", "Risk assessment (high level)", "Approval, rejection and re-application", "Ongoing monitoring and periodic review"],
@@ -499,7 +499,7 @@ export const Policies: PolicyDoc[] = [
     slug: "merchant-terms",
     title: "Merchant Terms",
     icon: "scale",
-    summary: "The terms that apply to merchants using BNYPay services.",
+    summary: "The terms that apply to merchants using Windype services.",
     status: "PublishedOnCurrentSite",
     approver: "Legal",
     expectedSections: ["Definitions and scope of services", "Merchant obligations", "Fees and settlement", "Chargebacks, disputes and refunds", "Prohibited activities", "Suspension and termination", "Liability, indemnity and governing law"],
@@ -511,7 +511,7 @@ export const Policies: PolicyDoc[] = [
     slug: "privacy-policy",
     title: "Privacy Policy",
     icon: "lock",
-    summary: "How BNYPay collects, uses, shares and protects personal data.",
+    summary: "How Windype collects, uses, shares and protects personal data.",
     status: "PublishedOnCurrentSite",
     approver: "Legal and Data Protection",
     expectedSections: ["Data we collect", "How and why we use it", "Sharing and disclosure", "Retention", "Security", "Your rights and how to exercise them", "Contact for privacy queries", "Updates to this policy"],
@@ -548,7 +548,7 @@ export const Policies: PolicyDoc[] = [
     slug: "prohibited-businesses",
     title: "Prohibited & Restricted Businesses Policy",
     icon: "ban",
-    summary: "Business types BNYPay cannot support, or supports only with conditions.",
+    summary: "Business types Windype cannot support, or supports only with conditions.",
     status: "Pending",
     approver: "Compliance and Risk",
     expectedSections: ["Prohibited business categories", "Restricted categories and conditions", "How eligibility is assessed", "Consequences of non-compliance"],
@@ -586,7 +586,7 @@ export function policyUrl(policy: PolicyDoc): string {
 // ---- Shared FAQs -----------------------------------------------------------------------------------------
 export const HomeFaqs: FaqItem[] = [
   {
-    question: "How do I become a BNYPay merchant?",
+    question: "How do I become a Windype merchant?",
     answerHtml:
       'Start by sending us an enquiry through the <a href="/contact?topic=BecomeMerchant">contact form</a>. Our team will guide you through the <a href="/merchant-onboarding">onboarding journey</a>: application, KYC/KYB verification, business and website review, risk assessment, agreement and activation.',
   },
@@ -606,12 +606,12 @@ export const HomeFaqs: FaqItem[] = [
       "It depends on your business and how quickly documents are provided. We do not publish a fixed approval timeline.</span>",
   },
   {
-    question: "How do I integrate BNYPay with my website or app?",
+    question: "How do I integrate Windype with my website or app?",
     answerHtml:
       'Developer resources are linked from <a href="/developers">Developers &amp; Integrations</a>. Our team can also help you choose an integration approach during onboarding.',
   },
   {
-    question: "Are there businesses BNYPay cannot support?",
+    question: "Are there businesses Windype cannot support?",
     answerHtml:
       'Yes. Some business types are prohibited or restricted. See <a href="/prohibited-businesses">Prohibited &amp; Restricted Businesses</a>. The approved list is being finalised, and eligibility is always subject to the approved policy.',
   },
@@ -625,32 +625,32 @@ export const HomeFaqs: FaqItem[] = [
 // ---- Short policy texts (shown on /policies/{slug} instead of the full document) -------------------------
 export const PolicyTexts: Record<string, string[]> = {
   "merchant-onboarding-policy": [
-    "BNYPAY conducts due diligence and onboarding of merchants in accordance with applicable laws, regulatory requirements, internal risk policies, and partner bank guidelines. Merchant onboarding is subject to satisfactory verification of business, KYC/KYB documents, risk assessment, and approval by BNYPAY. BNYPAY reserves the right to approve, reject, suspend, or terminate merchant services at its discretion in compliance with applicable regulations.",
+    "WINDYPE conducts due diligence and onboarding of merchants in accordance with applicable laws, regulatory requirements, internal risk policies, and partner bank guidelines. Merchant onboarding is subject to satisfactory verification of business, KYC/KYB documents, risk assessment, and approval by WINDYPE. WINDYPE reserves the right to approve, reject, suspend, or terminate merchant services at its discretion in compliance with applicable regulations.",
   ],
   "kyc-kyb": [
-    "To ensure a secure payment ecosystem, BNYPAY requires merchants to submit valid KYC/KYB documents including business registration, beneficial ownership details, identity, address proof, bank account details, and any additional documents requested during onboarding or periodic reviews.",
+    "To ensure a secure payment ecosystem, WINDYPE requires merchants to submit valid KYC/KYB documents including business registration, beneficial ownership details, identity, address proof, bank account details, and any additional documents requested during onboarding or periodic reviews.",
   ],
   "merchant-terms": [
-    "By using BNYPAY services, merchants agree to comply with applicable laws, card network rules, NPCI guidelines, partner bank requirements, anti-money laundering standards, and BNYPAY's operational policies. Merchants are responsible for the legality, quality, and fulfillment of products and services offered to customers.",
+    "By using WINDYPE services, merchants agree to comply with applicable laws, card network rules, NPCI guidelines, partner bank requirements, anti-money laundering standards, and WINDYPE's operational policies. Merchants are responsible for the legality, quality, and fulfillment of products and services offered to customers.",
   ],
   "privacy-policy": [
-    "BNYPAY is committed to protecting your personal data and processes information in accordance with applicable laws, including the Digital Personal Data Protection Act, 2023. Personal data is collected and used only for providing services, regulatory compliance, fraud prevention, and customer support. Individuals may request access, correction, erasure, withdrawal of consent, or submit privacy-related grievances through the designated contact channels.",
+    "WINDYPE is committed to protecting your personal data and processes information in accordance with applicable laws, including the Digital Personal Data Protection Act, 2023. Personal data is collected and used only for providing services, regulatory compliance, fraud prevention, and customer support. Individuals may request access, correction, erasure, withdrawal of consent, or submit privacy-related grievances through the designated contact channels.",
   ],
   "refund-cancellation": [
-    "BNYPAY acts solely as a payment technology provider and does not control merchant products or services. Refunds, returns, and cancellations are governed by the respective merchant's policies. Customers should contact the concerned merchant directly for refund-related requests.",
+    "WINDYPE acts solely as a payment technology provider and does not control merchant products or services. Refunds, returns, and cancellations are governed by the respective merchant's policies. Customers should contact the concerned merchant directly for refund-related requests.",
   ],
   "grievance-redressal": [
-    "BNYPAY is committed to prompt resolution of customer and merchant grievances. Complaints may be submitted via email, support portal, or designated grievance channels. All complaints will be acknowledged and addressed within the timelines prescribed under applicable regulations and internal service standards.",
+    "WINDYPE is committed to prompt resolution of customer and merchant grievances. Complaints may be submitted via email, support portal, or designated grievance channels. All complaints will be acknowledged and addressed within the timelines prescribed under applicable regulations and internal service standards.",
     "Grievance Redressal Officer Details",
     "Name: Ratika Dalal",
     "Email: ratika.dalal@bnypay.in",
     "Mobile: 9217345373",
   ],
   "prohibited-businesses": [
-    "BNYPAY does not support activities prohibited under applicable laws or considered high-risk under internal risk management policies. Businesses dealing in illegal products, regulated substances, fraudulent schemes, counterfeit goods, unauthorized financial services, or other restricted categories may be declined, suspended, or terminated.",
+    "WINDYPE does not support activities prohibited under applicable laws or considered high-risk under internal risk management policies. Businesses dealing in illegal products, regulated substances, fraudulent schemes, counterfeit goods, unauthorized financial services, or other restricted categories may be declined, suspended, or terminated.",
   ],
   "responsible-disclosure": [
-    "BNYPAY is committed to maintaining the security and integrity of its systems. Security researchers who identify potential vulnerabilities may report them responsibly to BNYPAY. We encourage responsible disclosure and request that any findings be reported confidentially to allow remediation before public disclosure.",
+    "WINDYPE is committed to maintaining the security and integrity of its systems. Security researchers who identify potential vulnerabilities may report them responsibly to WINDYPE. We encourage responsible disclosure and request that any findings be reported confidentially to allow remediation before public disclosure.",
     "Security Contact: security@bnypay.in",
   ],
 };

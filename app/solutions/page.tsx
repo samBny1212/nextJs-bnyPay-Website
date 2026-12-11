@@ -10,13 +10,13 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Solutions";
 const DESCRIPTION =
-  "Explore BNYPay solutions: Payment Solutions, BNY Collect, Payouts, Vendor Payments, Payment Links and UPI Mandates.";
+  "Explore Windype solutions: Payment Solutions, Windype Collect, Payouts, Vendor Payments, Payment Links and UPI Mandates.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/solutions" });
 
 const NEEDS = [
   { need: "Accept online payments at checkout", slug: "payment-solutions" },
-  { need: "Identify and reconcile incoming bank transfers", slug: "bny-collect" },
+  { need: "Identify and reconcile incoming bank transfers", slug: "windype-collect" },
   { need: "Send money to vendors, partners or customers", slug: "payouts" },
   { need: "Split collections between sellers on a marketplace", slug: "vendor-payments" },
   { need: "Get paid without a website checkout", slug: "payment-links" },
@@ -30,7 +30,7 @@ export default function SolutionsPage() {
     <>
       <JsonLd
         data={{
-          ...webPageJsonLd({ path: "/solutions", name: `${TITLE} | BNYPay`, description: DESCRIPTION, type: "CollectionPage" }),
+          ...webPageJsonLd({ path: "/solutions", name: `${TITLE} | Windype`, description: DESCRIPTION, type: "CollectionPage" }),
           mainEntity: {
             "@type": "ItemList",
             itemListElement: Products.map((p, i) => ({
@@ -56,7 +56,7 @@ export default function SolutionsPage() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">All solutions</p>
-            <h2 id="all-solutions-title">Six BNYPay solutions</h2>
+            <h2 id="all-solutions-title">Six Windype solutions</h2>
             <p className="lead">Each solution page explains what it does, typical use cases and how to get started.</p>
           </div>
           <div className="grid grid--3">

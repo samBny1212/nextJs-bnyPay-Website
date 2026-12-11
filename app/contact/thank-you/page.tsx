@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Thank you",
-  description: "Your enquiry to BNYPay has been received.",
+  description: "Your enquiry to Windype has been received.",
   path: "/contact/thank-you",
   noIndex: true,
 });
@@ -18,7 +18,7 @@ export default async function ThankYouPage() {
   const jar = await cookies();
   const reference = jar.get(REFERENCE_COOKIE)?.value;
   // Only reachable straight after submitting the form.
-  if (!reference || !/^BNY-[0-9A-F]{8}$/.test(reference)) redirect("/contact");
+  if (!reference || !/^WDP-[0-9A-F]{8}$/.test(reference)) redirect("/contact");
 
   const isDev = process.env.NODE_ENV === "development";
   const missing = isDev ? missingSmtpSettings() : [];

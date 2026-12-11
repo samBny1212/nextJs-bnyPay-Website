@@ -9,7 +9,7 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Compliance & Governance";
 const DESCRIPTION =
-  "BNYPay's compliance and governance framework: AML, KYC, information security, privacy, merchant risk management, fraud prevention, transaction monitoring and grievance redressal.";
+  "Windype's compliance and governance framework: AML, KYC, information security, privacy, merchant risk management, fraud prevention, transaction monitoring and grievance redressal.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/compliance-governance" });
 
@@ -18,10 +18,10 @@ const d = (n: number) => ({ "--d": n }) as CSSProperties;
 export default function GovernancePage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/compliance-governance", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/compliance-governance", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Compliance & governance"
-        lead="The frameworks and policies that keep BNYPay safe, fair and accountable for merchants and their customers."
+        lead="The frameworks and policies that keep Windype safe, fair and accountable for merchants and their customers."
         eyebrow="Company"
         breadcrumbs={[{ label: "Compliance & governance" }]}
         icon="scale"
@@ -102,7 +102,7 @@ export default function GovernancePage() {
           title: "Need a compliance document for due diligence?",
           text: "Our team can help with information requests from partners and merchants.",
           primary: { label: "Contact us", url: "/contact" },
-          secondary: { label: "Security at BNYPay", url: "/security" },
+          secondary: { label: "Security at Windype", url: "/security" },
         }}
       />
     </>

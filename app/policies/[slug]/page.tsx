@@ -40,7 +40,7 @@ export default async function PolicyPage({ params }: { params: Promise<{ slug: s
   if (policy.dedicatedPath) permanentRedirect(policy.dedicatedPath);
 
   const jsonLd = (
-    <JsonLd data={webPageJsonLd({ path: `/policies/${policy.slug}`, name: `${policy.title} | BNYPay`, description: policy.summary })} />
+    <JsonLd data={webPageJsonLd({ path: `/policies/${policy.slug}`, name: `${policy.title} | Windype`, description: policy.summary })} />
   );
   const paragraphs = PolicyTexts[policy.slug] ?? [];
 

@@ -16,7 +16,7 @@ export function generateStaticParams() {
   return Products.map((p) => ({ slug: p.slug }));
 }
 
-const describe = (p: Product) => `${p.name} by BNYPay: ${p.summary}`;
+const describe = (p: Product) => `${p.name} by Windype: ${p.summary}`;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const product = findProduct((await params).slug);
@@ -29,7 +29,7 @@ type PreviewRow = [icon: string, who: string, meta: string, amount: string, stat
 // Illustrative dashboard rows (sample data only) for the preview, by product.
 function previewFor(slug: string): PreviewRow[] {
   switch (slug) {
-    case "bny-collect":
+    case "windype-collect":
       return [
         ["bank", "VA · Acme Traders", "NEFT · 11:20", "₹42,000.00", "Received", true],
         ["bank", "VA · Northwind Ltd", "RTGS · 10:05", "₹2,15,000.00", "Received", true],
@@ -86,7 +86,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path, name: `${model.name} | BNYPay`, description: describe(model) })} />
+      <JsonLd data={webPageJsonLd({ path, name: `${model.name} | Windype`, description: describe(model) })} />
       <JsonLd
         data={serviceJsonLd({
           path,

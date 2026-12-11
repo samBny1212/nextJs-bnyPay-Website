@@ -6,9 +6,9 @@ import path from "node:path";
 import { siteConfig } from "../site-config";
 import type { ValidEnquiry } from "./validation";
 
-/** A short reference the visitor can quote, e.g. BNY-7184EF6A. */
+/** A short reference the visitor can quote, e.g. WDP-7184EF6A. */
 export function newReference(): string {
-  return "BNY-" + randomBytes(4).toString("hex").toUpperCase();
+  return "WDP-" + randomBytes(4).toString("hex").toUpperCase();
 }
 
 /**

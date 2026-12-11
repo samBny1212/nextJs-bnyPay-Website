@@ -16,11 +16,11 @@ import {
 import { Icon } from "./Icon";
 import { Logo } from "./Logo";
 
-const WORDMARK = "BNYPay";
+const WORDMARK = "Windype";
 
 /**
  * Beam wordmark footer: always-dark navy section crossed by a slow diagonal shaft of brand light,
- * closing on a giant, bottom-cropped "BNYPay" wordmark the light runs through. The beam, pointer
+ * closing on a giant, bottom-cropped "Windype" wordmark the light runs through. The beam, pointer
  * glow, reveal and letter fitting are progressive enhancements in the site script (initBeamFooter);
  * without JavaScript this is a plain, fully usable footer.
  */
@@ -42,8 +42,8 @@ export function Footer({ dashboardUrl }: { dashboardUrl: string }) {
       <div className="container bwf-inner">
         <div className="bwf-top">
           <div className="footer-brand bwf-brand">
-            <Link className="bwf-logo bwf-fade" href="/" aria-label="BNYPay home">
-              <Logo width={152} height={32} />
+            <Link className="bwf-logo bwf-fade" href="/" aria-label="Windype home">
+              <Logo width={162} height={32} />
             </Link>
             <p className="bwf-tagline bwf-fade">Payment acceptance, collections, payouts, payment links and UPI mandates for businesses.</p>
             <div className="bwf-cta bwf-fade">
@@ -51,7 +51,7 @@ export function Footer({ dashboardUrl }: { dashboardUrl: string }) {
                 Become a Merchant <Icon name="arrow-right" className="icon--sm icon--move" />
               </Link>
             </div>
-            <ul className="bwf-chips bwf-fade" aria-label="What BNYPay offers">
+            <ul className="bwf-chips bwf-fade" aria-label="What Windype offers">
               <li><span className="bwf-chip-dot" aria-hidden="true"></span>Collections</li>
               <li><span className="bwf-chip-dot" aria-hidden="true"></span>Payouts</li>
               <li><span className="bwf-chip-dot" aria-hidden="true"></span>UPI mandates</li>
@@ -89,7 +89,7 @@ export function Footer({ dashboardUrl }: { dashboardUrl: string }) {
             <nav className="footer-col bwf-col" aria-labelledby="ft-company">
               <h2 className="bwf-label" id="ft-company">Company &amp; support</h2>
               <ul>
-                <li className="bwf-fade"><Link className="bwf-link" href="/about"><span className="bwf-link-t">About BNYPay</span></Link></li>
+                <li className="bwf-fade"><Link className="bwf-link" href="/about"><span className="bwf-link-t">About Windype</span></Link></li>
                 <li className="bwf-fade"><Link className="bwf-link" href="/pricing"><span className="bwf-link-t">Pricing</span></Link></li>
                 <li className="bwf-fade"><Link className="bwf-link" href="/contact"><span className="bwf-link-t">Contact sales</span></Link></li>
                 <li className="bwf-fade"><Link className="bwf-link" href="/contact?topic=Support"><span className="bwf-link-t">Merchant support</span></Link></li>
@@ -173,7 +173,7 @@ export function Footer({ dashboardUrl }: { dashboardUrl: string }) {
 
         <div className="footer-bottom bwf-bottom bwf-fade">
           <div className="bwf-legal">
-            <p>{`© ${year} ${LegalEntity}. BNYPay is a brand of ${LegalEntity}.`}</p>
+            <p>{`© ${year} ${LegalEntity}. Windype is a brand of ${LegalEntity}.`}</p>
           </div>
           <a className="bwf-top-btn" href="#main" data-back-to-top="">
             <span>Back to top</span>
@@ -188,7 +188,7 @@ export function Footer({ dashboardUrl }: { dashboardUrl: string }) {
           <div className="bwf-word-in" aria-hidden="true" data-bwf-word-in="">
             {WORDMARK.split("").map((ch, i) => (
               <span className="bwf-lw" key={i} style={{ "--bwf-d": `${260 + i * 75}ms` } as CSSProperties}>
-                <span className={`bwf-l${i >= 3 ? " bwf-l--pay" : ""}`}>{ch}</span>
+                <span className={`bwf-l${i >= 4 ? " bwf-l--pay" : ""}`}>{ch}</span>
               </span>
             ))}
           </div>

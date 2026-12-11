@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BNYPay design system
+   Windype design system
    1. Tokens            8. Page header & breadcrumbs   15. Checklist
    2. Base              9. Sections & headings         16. Code window & developer
    3. Typography       10. Cards                       17. FAQ accordion
@@ -12,7 +12,7 @@
 
 /* 1. Tokens ---------------------------------------------------------------- */
 :root {
-    /* Brand (sampled from the existing BNYPay logo) */
+    /* Brand (sampled from the existing Windype logo) */
     --c-brand: #2F5598;
     --c-brand-600: #284B88;
     --c-brand-700: #213F74;
@@ -555,7 +555,7 @@ main:focus { outline: none; }
 .brand:hover { transform: translateY(-1px); filter: drop-shadow(0 6px 12px var(--c-glow)); }
 .brand img { height: 30px; width: auto; }
 @media (min-width: 1080px) { .brand img { height: 32px; } }
-/* The logo's dark-blue "BNY" needs lifting on dark backgrounds. */
+/* The logo's dark-blue "Wind" needs lifting on dark backgrounds. */
 [data-theme="dark"] .brand img, [data-theme="dark"] .footer-brand img { filter: brightness(1.55) saturate(1.1); }
 
 .nav-toggle {
@@ -2297,7 +2297,7 @@ html:not(.js) .faq__sign { display: none; }
 /* 21. Footer --------------------------------------------------------------- */
 /* Beam wordmark footer. Always midnight navy (like the hero and CTA panels) in both themes,
    crossed by a slow diagonal shaft of brand light that also runs through the giant, bottom-
-   cropped "BNYPay" wordmark. js/site.js (initBeamFooter) drives --bwf-b (beam position),
+   cropped "Windype" wordmark. js/site.js (initBeamFooter) drives --bwf-b (beam position),
    --bwf-px/--bwf-py/--bwf-g (pointer glow), fits the wordmark and sets data-in for the reveal.
    With no JavaScript everything still renders, just without motion. */
 .bwf {
@@ -2506,7 +2506,7 @@ html:not(.js) .faq__sign { display: none; }
 }
 .bwf-lw { display: inline-block; transition: translate 1.25s cubic-bezier(.16, .84, .2, 1) var(--bwf-d, 0ms); }
 .bwf-l {
-    --bwf-wt: #2D53A3;          /* resting fill, top: BNY blue */
+    --bwf-wt: #2D53A3;          /* resting fill, top: Windype blue */
     --bwf-wf: #1A3272;          /* resting fill, foot: deeper blue, still clearly visible */
     --bwf-lit: var(--bwf-acc);
     display: inline-block; cursor: default;
@@ -2521,7 +2521,7 @@ html:not(.js) .faq__sign { display: none; }
     transition: transform .5s cubic-bezier(.2, .9, .25, 1.2), filter .4s;
     transform-origin: 50% 100%;
 }
-.bwf-l--pay { --bwf-wt: #16B8AE; --bwf-wf: #0B6A6E; --bwf-lit: var(--bwf-teal); }   /* "Pay" in BNYPay teal */
+.bwf-l--pay { --bwf-wt: #16B8AE; --bwf-wf: #0B6A6E; --bwf-lit: var(--bwf-teal); }   /* "ype" in Windype teal */
 .js .bwf-l { cursor: pointer; }
 .bwf-l:hover { transform: translateY(-.045em); filter: brightness(1.35) saturate(1.15); }
 .bwf-l.is-hop { animation: bwf-hop .75s cubic-bezier(.2, .8, .2, 1); }

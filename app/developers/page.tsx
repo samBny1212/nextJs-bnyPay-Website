@@ -8,7 +8,7 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Developers & Integrations";
 const DESCRIPTION =
-  "Developer resources for integrating BNYPay: getting started, API reference, guides, test environment, plugins, webhooks and integration security.";
+  "Developer resources for integrating Windype: getting started, API reference, guides, test environment, plugins, webhooks and integration security.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/developers" });
 
@@ -24,7 +24,7 @@ const AREAS = [
 ];
 
 // Pseudo-code shown verbatim in the code window (whitespace matters inside <pre>).
-const CODE_HTML = `<span class="tok-c">// Illustrative pseudo-code — not BNYPay's actual API.</span>
+const CODE_HTML = `<span class="tok-c">// Illustrative pseudo-code — not Windype's actual API.</span>
 <span class="tok-c">// See the developer portal for real endpoints.</span>
 
 <span class="tok-n">order</span> = <span class="tok-f">createOrder</span>(amount, currency, <span class="tok-s">"INV-2291"</span>)
@@ -42,10 +42,10 @@ export default function DevelopersPage() {
   const portal = siteConfig.developerPortalUrl;
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/developers", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/developers", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Developers & integrations"
-        lead="Resources to connect BNYPay to your website, app or back office: from getting started to handling payment updates securely."
+        lead="Resources to connect Windype to your website, app or back office: from getting started to handling payment updates securely."
         eyebrow="Developers"
         breadcrumbs={[{ label: "Developers" }]}
         icon="terminal"
@@ -58,7 +58,7 @@ export default function DevelopersPage() {
           <div className="section-head">
             <p className="eyebrow">Documentation areas</p>
             <h2 id="resources-title">What developer documentation covers</h2>
-            <p className="lead">These areas are being confirmed against BNYPay&apos;s actual documentation. Each one is marked until it is.</p>
+            <p className="lead">These areas are being confirmed against Windype&apos;s actual documentation. Each one is marked until it is.</p>
           </div>
 
           <div className="notice notice--draft" style={{ marginBottom: "var(--s-6)" }}>
@@ -68,7 +68,7 @@ export default function DevelopersPage() {
               <a href={portal} rel="noopener">
                 dev.bnypay.in<span className="sr-only"> (external site)</span>
               </a>
-              {" is linked from the current BNYPay website, but its contents could not be verified during this build. The current website also mentions WordPress and Shopify plugins — pending confirmation."}
+              {" is linked from the current Windype website, but its contents could not be verified during this build. The current website also mentions WordPress and Shopify plugins — pending confirmation."}
             </div>
           </div>
 
@@ -92,7 +92,7 @@ export default function DevelopersPage() {
           <div className="section-head">
             <p className="eyebrow">How it typically works</p>
             <h2 id="flow-title">A generic online payment integration flow</h2>
-            <p className="lead">This is a common pattern across payment providers, shown for orientation. It is not BNYPay-specific documentation.</p>
+            <p className="lead">This is a common pattern across payment providers, shown for orientation. It is not Windype-specific documentation.</p>
           </div>
           <ol className="flow">
             <li data-reveal="" style={d(0)}><h3>Create a payment</h3><p>Your server creates a payment or order for the amount the customer owes.</p></li>
@@ -109,7 +109,7 @@ export default function DevelopersPage() {
             <p className="eyebrow">Illustration</p>
             <h2 id="code-title">What an integration looks like in code</h2>
             <p className="lead">
-              The example on this page is pseudo-code that shows the shape of a typical integration. It does not use BNYPay&apos;s real API names, endpoints or credentials.
+              The example on this page is pseudo-code that shows the shape of a typical integration. It does not use Windype&apos;s real API names, endpoints or credentials.
             </p>
             <a className="btn btn-outline-light" href={portal} rel="noopener">
               Visit the developer portal <Icon name="external" className="icon--sm" />
@@ -136,7 +136,7 @@ export default function DevelopersPage() {
             <div className="notice notice--info">
               <Icon name="info" />
               <span>
-                <strong>General good practice — not BNYPay-specific documentation.</strong> Follow BNYPay&apos;s security guidelines once published.
+                <strong>General good practice — not Windype-specific documentation.</strong> Follow Windype&apos;s security guidelines once published.
               </span>
             </div>
           </div>
@@ -154,7 +154,7 @@ export default function DevelopersPage() {
       <CtaPanel
         cta={{
           title: "Planning an integration?",
-          text: "Tell us what you are building and which BNYPay solutions you need. Our team can help you choose an integration approach.",
+          text: "Tell us what you are building and which Windype solutions you need. Our team can help you choose an integration approach.",
           primary: { label: "Ask about integration", url: "/contact?topic=Integration" },
           secondary: { label: "Become a Merchant", url: "/contact?topic=BecomeMerchant" },
         }}

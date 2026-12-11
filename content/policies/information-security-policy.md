@@ -20,22 +20,22 @@ Effective Date: 30th Sept, 2026
 Version: 3.4
 
 | Document Name | ISMS Policy |
-| Document Owner | BNY Pay - GRC Team |
+| Document Owner | Windype - GRC Team |
 | Department | GRC |
 
 # 1 INTRODUCTION
 
-Information is one of BNYPay's most important assets. Protection of information assets is necessary to establish and maintain trust between BNYPay and its customers. Timely and reliable information is necessary to process transactions. BNYPay’s earnings and capital can be adversely affected if this information becomes available to unauthorized parties or altered or is not available when it is needed.
+Information is one of Windype's most important assets. Protection of information assets is necessary to establish and maintain trust between Windype and its customers. Timely and reliable information is necessary to process transactions. Windype’s earnings and capital can be adversely affected if this information becomes available to unauthorized parties or altered or is not available when it is needed.
 
-Information Security Management is the process by which BNYPay protects and secures assets and resources that processes and maintains information vital to its operations.
+Information Security Management is the process by which Windype protects and secures assets and resources that processes and maintains information vital to its operations.
 
-BNYPay will measure, manage and control the risks to such assets to ensure data availability, integrity, and confidentiality.
+Windype will measure, manage and control the risks to such assets to ensure data availability, integrity, and confidentiality.
 
-This Manual is a part of the ISMS documentation and is intended as a reference document describing the framework of the ISMS as applicable to BNYPay. This manual indicates the organization structure, an overview of the company, the key processes defined and established as a requirement of the ISMS.
+This Manual is a part of the ISMS documentation and is intended as a reference document describing the framework of the ISMS as applicable to Windype. This manual indicates the organization structure, an overview of the company, the key processes defined and established as a requirement of the ISMS.
 
 ## 1.1 Objectives
 
-- To provide an outline of the ISMS implemented in BNYPay environment
+- To provide an outline of the ISMS implemented in Windype environment
 - To be used to demonstrate the information security management system
 - To be as an input for training of key personnel responsible for maintaining the information security management system
 
@@ -43,19 +43,19 @@ This Manual is a part of the ISMS documentation and is intended as a reference d
 
 **The scope of ISMS will cover:**
 
-- BNYPay’s Software Development & Testing (Product and Projects), Finance, HR, Legal and Network Communications
-- Key information assets as identified by BNYPay
+- Windype’s Software Development & Testing (Product and Projects), Finance, HR, Legal and Network Communications
+- Key information assets as identified by Windype
 - It also includes support services such as Administration (Office, System), Human Resource, Training
 
 ## 2.1 Organization Background
 
-BNY Finserv Private Limited, operating under the brand BNYPay, is a payment aggregator regulated by the Reserve Bank of India under the Payment and Settlement Systems Act, 2007, and subject to the Reserve Bank of India (Regulation of Payment Aggregators) Directions, 2025. ENTITY NAMING — this policy set uses 'BNY FINSERV PRIVATE LIMITED', 'BNY Finserv Pvt Ltd', 'BNY Finserv Pvt Lts', 'BNYPay' and 'BNYPay Technologies Pvt Ltd' interchangeably, and gives a registered office in Bengaluru while naming a Mumbai law enforcement contact. The legal entity name is BNY Finserv Private Limited and the approved short form is BNYPay; these shall be used consistently across all documents.
+BNY Finserv Private Limited, operating under the brand Windype, is a payment aggregator regulated by the Reserve Bank of India under the Payment and Settlement Systems Act, 2007, and subject to the Reserve Bank of India (Regulation of Payment Aggregators) Directions, 2025. ENTITY NAMING — this policy set uses 'BNY FINSERV PRIVATE LIMITED', 'BNY Finserv Pvt Ltd', 'BNY Finserv Pvt Lts', 'Windype' and 'Windype Technologies Pvt Ltd' interchangeably, and gives a registered office in Bengaluru while naming a Mumbai law enforcement contact. The legal entity name is BNY Finserv Private Limited and the approved short form is Windype; these shall be used consistently across all documents.
 
-BNYPay is PCI DSS certified company.
+Windype is PCI DSS certified company.
 
 **Our Approach is “Security is Our Motto”**
 
-BNYPay differentiates itself from the rest in terms of:
+Windype differentiates itself from the rest in terms of:
 
 - Depth of knowledge
 - Good operational competence
@@ -66,7 +66,7 @@ BNYPay differentiates itself from the rest in terms of:
 
 Security and Quality is an integral part of our commitment to providing value added and cost effective products and services
 
-**BNYPay strives to make a difference by:**
+**Windype strives to make a difference by:**
 
 - Establishing and aligning our business objectives to achieve the highest levels of Customer satisfaction
 - Delivering feature-rich, error-free products and services to cater to the business needs of our Customers
@@ -558,7 +558,7 @@ To ensure that information security is implemented and operated in accordance wi
 
 # 12 RISK MANAGEMENT
 
-The loss of confidentiality, Integrity and Availability could have a severe impact on BNYPay information assets. Therefore BNYPay has recognized the need for a formal process of risk assessment to be conducted on an ongoing basis. Risk Assessment would be conducted annually.
+The loss of confidentiality, Integrity and Availability could have a severe impact on Windype information assets. Therefore Windype has recognized the need for a formal process of risk assessment to be conducted on an ongoing basis. Risk Assessment would be conducted annually.
 
 Risk assessment will separate the High, Medium and Low level risks and provide data for the evaluation and treatment of risks. The level of risks is determined by the combination of probability and impact based on the risk benchmarks.
 
@@ -580,7 +580,7 @@ OCTAVE allegro is a methodology to streamline and optimize the process of assess
 
 Information security management requires good planning of various security measures, proper organization of resources, efficient implementation by competent individuals, and monitoring by the top management on a continuous basis.
 
-BNYPay has identified the importance of involving the people from all parts of the organization to ensure the security of information assets. The following are the different roles of the people involved in effectively implementing and maintaining the ISMS.
+Windype has identified the importance of involving the people from all parts of the organization to ensure the security of information assets. The following are the different roles of the people involved in effectively implementing and maintaining the ISMS.
 
 - The roles to the respective person will be allocated along with the job profile given to them during the appointment
 - The allocation of the roles and responsibilities to the new personnel will be based on their experience
@@ -607,7 +607,7 @@ The organisation is fully aware of the security incident reporting process defin
 
 This document is valid from 1 April 2026 and shall be reviewed at least annually, and on any material change to the business, the regulatory environment or the risk profile. The next scheduled review date shall be recorded in the document control block.
 
-The owner of this document is the BNYPay Security team who must review and, if necessary, update the document at least once a year.
+The owner of this document is the Windype Security team who must review and, if necessary, update the document at least once a year.
 
 # APPENDIX POLICIES FOR COMPREHENSIVE INFOSEC GOVERNANCE
 
@@ -615,13 +615,13 @@ The owner of this document is the BNYPay Security team who must review and, if n
 
 ## Introduction
 
-In the course of carrying out its business functions, BNYPay (company) may collect many different types of information, including financial, and personal information belonging to their customers. BNYPay values the ability to communicate and share this collected information appropriately. Such information is an important resource of the company and any person who uses information collected by the company has a responsibility to maintain and protect this resource. Union and state laws and regulations, as well as industry standards, also impose obligations on the company to protect the confidentiality, integrity and availability of this information.
+In the course of carrying out its business functions, Windype (company) may collect many different types of information, including financial, and personal information belonging to their customers. Windype values the ability to communicate and share this collected information appropriately. Such information is an important resource of the company and any person who uses information collected by the company has a responsibility to maintain and protect this resource. Union and state laws and regulations, as well as industry standards, also impose obligations on the company to protect the confidentiality, integrity and availability of this information.
 
-This Charter and the information security policies adopted by BNYPay hereunder (collectively, the “Information Security Policies”) define the principles and terms of the company's Information Security Management Program (the “Information Security Program”) and the responsibilities of the members of the company in carrying out the Information Security Program.
+This Charter and the information security policies adopted by Windype hereunder (collectively, the “Information Security Policies”) define the principles and terms of the company's Information Security Management Program (the “Information Security Program”) and the responsibilities of the members of the company in carrying out the Information Security Program.
 
 The information resources (the “Information Resources”) included in the scope of the Information Security Policies are:
 
-- All BNYPay data regardless of the storage medium (e.g., paper, electronic tape, cartridge, disk, optical media, external drive, internal hard drive, etc.) and regardless of form (e.g., text, graphic, video, audio, etc.);
+- All Windype data regardless of the storage medium (e.g., paper, electronic tape, cartridge, disk, optical media, external drive, internal hard drive, etc.) and regardless of form (e.g., text, graphic, video, audio, etc.);
 - The computing hardware and software systems (as defined in Section IV below) that process, transmit and store company and customer data; and
 - The networks that transport company data.
 
@@ -662,7 +662,7 @@ The following teams/groups have been established to govern security, policy and 
 
 ### C. Security and Governance Management
 
-Security Managers are Managers in the company Information Security Office (the “BNYPay Information Security Office”). Security Managers are responsible for the day to day management of the Information Security Program, including:
+Security Managers are Managers in the company Information Security Office (the “Windype Information Security Office”). Security Managers are responsible for the day to day management of the Information Security Program, including:
 
 - Developing, documenting and disseminating the Information Security Policies;
 - Educating and training company personnel in information security matters;
@@ -737,7 +737,7 @@ Violations of the Information Security Policies may result in corrective actions
 
 ## 2 Overview
 
-Information being the primary asset, all the employees should understand appropriate data access and handling procedure of information assets at BNYPay. This is to protect the assets from being inadvertently compromised by unauthorized personnel using insecure media.
+Information being the primary asset, all the employees should understand appropriate data access and handling procedure of information assets at Windype. This is to protect the assets from being inadvertently compromised by unauthorized personnel using insecure media.
 
 ## 3 Purpose
 
@@ -745,7 +745,7 @@ This policy will help employees in understanding the information available on di
 
 ## 4 Scope
 
-This is applicable to all the business related information of BNYPay. The scope of access extends to employees of BNYPay, who have access to such information.
+This is applicable to all the business related information of Windype. The scope of access extends to employees of Windype, who have access to such information.
 
 ## 5 Policy
 
@@ -785,12 +785,12 @@ Information security is enforced based on the confidentiality level rating descr
 | | Public | Company Internal | Sensitive | Restricted |
 | --- | --- | --- | --- | --- |
 | Labeling (Paper/fax, Diskette, or Tape) | Accessible to all. | Recommended that media containing this information should be official media. Official hard copies will be identified by the company seal. | < | < |
-| Labeling (Electronic File or E-mail) | Accessible to all. | Appropriate markings (should indicate “Confidential;” where possible) within the attachment and the email should contain the “BNYPay disclaimers”. | < | < |
-| Storage (Paper, Diskette, or Tape – media/backup media containing the information) | Accessible to all. | Secure office | Secure office Need not be locked if access to the building is restricted to BNYPay employees and authorized non-employees | Storage in a locked drawer, file cabinet, or office required. |
+| Labeling (Electronic File or E-mail) | Accessible to all. | Appropriate markings (should indicate “Confidential;” where possible) within the attachment and the email should contain the “Windype disclaimers”. | < | < |
+| Storage (Paper, Diskette, or Tape – media/backup media containing the information) | Accessible to all. | Secure office | Secure office Need not be locked if access to the building is restricted to Windype employees and authorized non-employees | Storage in a locked drawer, file cabinet, or office required. |
 | Storage (Electronic File or E-mail) | Accessible to all. | System and email/email client should be password protected | < | < |
 | Retention Period* | - | The final versions of documents / records relating to projects are retained as long as the relationship is ongoing. Subsequently the documents are archived. | < | < |
 | Transmission (Paper/fax, Diskette, or Tape) | Accessible to all. | Internal – No security requirements. External – Appropriately marked and sealed to prevent unauthorized access. It is recommended that contents on storage media be password protected for further security. Items will be transported by known persons (employees) or recognized agencies. | Appropriately marked and sealed to prevent unauthorized access. It is recommended that contents on storage media be password protected for further security, unless the recipient specifies otherwise. Items will be transported by authorized persons (asset owner, employees) or recognized agencies. | < |
-| Transmission (E-mail or Electronic File) | Accessible to all. | Information may be sent via email containing the “BNYPay disclaimers”. | < | Information may be sent via email with “BNYPay disclaimers”. Recommended that files should be password protected; password sent independently |
+| Transmission (E-mail or Electronic File) | Accessible to all. | Information may be sent via email containing the “Windype disclaimers”. | < | Information may be sent via email with “Windype disclaimers”. Recommended that files should be password protected; password sent independently |
 | Disposal (Paper, Soft copy) | Accessible to all. | Hard copies, which are nonessential, shall be destroyed. Essential copies also shall be destroyed after use through shredder. Soft copies, which are nonessential, shall be deleted, else should be separated or identifiable (version number / date) from the current documents. | Hard copies, which are nonessential , shall be destroyed. Essential copies also shall be destroyed after use through shredder. Soft copies, which are nonessential, shall be deleted, else should be separated or identifiable (version number / date) from the current documents. | Disposal of the Confidential Information (directly submitted by the client to the organization) will be as specified in the Agreement. Other non-essential restricted hard copies should be destroyed manually or through shredder (pin mailers) and a record of the same maintained. Disposal of client data will be informed to the client before disposal. Soft copies, which are nonessential, shall be deleted, else should be separated or identifiable (version number / date) from the current documents. |
 | Disposal (Diskette, Hard Disks/Drives, or Tape) | Accessible to all. | Refer Asset disposal - Asset Management Policy | < | < |
 
@@ -818,7 +818,7 @@ Key business systems are segregated from the networks and therefore communicatio
 
 ## 6 Enforcement
 
-BNYPay shall conduct an internal audit on the activities periodically to ensure compliance of this policy. Any employee found to have violated this policy might be subject to disciplinary action, up to and including immediate suspension or termination from employment.
+Windype shall conduct an internal audit on the activities periodically to ensure compliance of this policy. Any employee found to have violated this policy might be subject to disciplinary action, up to and including immediate suspension or termination from employment.
 
 ## 7 Guidelines and Formats
 
@@ -828,11 +828,11 @@ Refer Clear Desk & Clear Screen Policy
 
 ## 1. Purpose
 
-The aim of the incident management policy is to provide organization-wide guidance to BNYPay employees on the proper response to, and efficient and timely reporting of, information security-related incidents, such as computer viruses, unauthorized user activity, suspected compromise of data etc. It also addresses non-IT incidents such as power failure. Further, this policy provides guidance regarding the need for developing and maintaining an incident management process within BNYPay.
+The aim of the incident management policy is to provide organization-wide guidance to Windype employees on the proper response to, and efficient and timely reporting of, information security-related incidents, such as computer viruses, unauthorized user activity, suspected compromise of data etc. It also addresses non-IT incidents such as power failure. Further, this policy provides guidance regarding the need for developing and maintaining an incident management process within Windype.
 
 ## 2. Scope
 
-This document applies to all employees, contractors, business partners, third-party employees or individuals (intern or guest) with access to BNYPay’s Information / Information systems.
+This document applies to all employees, contractors, business partners, third-party employees or individuals (intern or guest) with access to Windype’s Information / Information systems.
 
 ## 3. Responsibility
 
@@ -840,12 +840,12 @@ The GRC team is primarily responsible for implementation and ensuring adherence 
 
 ## 4. Risk
 
-BNYPay recognizes that there are risks associated with users accessing and handling information in order to conduct official business. This policy aims to mitigate the following risks:
+Windype recognizes that there are risks associated with users accessing and handling information in order to conduct official business. This policy aims to mitigate the following risks:
 
 - To reduce the impact of information security breaches by ensuring incidents are followed up correctly.
 - To help identify areas for improvement to decrease the risk and impact of future incidents.
 
-Non-compliance with this policy could have a significant effect on the efficient operation of the BNYPay and may result in financial loss and an inability to provide necessary services to our customers.
+Non-compliance with this policy could have a significant effect on the efficient operation of the Windype and may result in financial loss and an inability to provide necessary services to our customers.
 
 ## 5. Privacy
 
@@ -884,11 +884,11 @@ The GRC team shall ensure that:
 
 ## 7. Policy Compliance
 
-If any user is found to have breached this policy, they may be subject to BNYPay disciplinary procedure. If a criminal offence is considered to have been committed further action may be taken to assist in the prosecution of the offender(s). If you do not understand the implications of this policy or how it may apply to you, seek advice from your line manager or Incident Response Team.
+If any user is found to have breached this policy, they may be subject to Windype disciplinary procedure. If a criminal offence is considered to have been committed further action may be taken to assist in the prosecution of the offender(s). If you do not understand the implications of this policy or how it may apply to you, seek advice from your line manager or Incident Response Team.
 
 ## 8. Policy Governance
 
-The following table identifies who within BNYPay is Accountable, Responsible, Informed or Consulted with regards to this policy. The following definitions apply:
+The following table identifies who within Windype is Accountable, Responsible, Informed or Consulted with regards to this policy. The following definitions apply:
 
 - Responsible – the person(s) responsible for developing and implementing the policy.
 - Accountable – the person who has ultimate accountability and authority for the policy.
@@ -956,16 +956,16 @@ All the exceptions to this policy are handled by the exception management proces
 
 The BCP policy covers the following:
 
-+ 1. BNYPay Corporate Network
-+ 2. BNYPay Service Network
++ 1. Windype Corporate Network
++ 2. Windype Service Network
 
-## BNYPay Corporate Network
+## Windype Corporate Network
 
-BNYPay corporate network is to be composed of services that run out of cloud from reputed service providers (communication systems, human resource management systems, project management systems, endpoint security management systems, etc). All these services are to provide their own redundancy and disaster recovery mechanisms and as such should have a very high availability and reliability (99.99 for all critical services). This is to ensure that BNYPay can function normally ensuring BAU in case of any disaster happening in its office infrastructure or disaster to any single service provider.
+Windype corporate network is to be composed of services that run out of cloud from reputed service providers (communication systems, human resource management systems, project management systems, endpoint security management systems, etc). All these services are to provide their own redundancy and disaster recovery mechanisms and as such should have a very high availability and reliability (99.99 for all critical services). This is to ensure that Windype can function normally ensuring BAU in case of any disaster happening in its office infrastructure or disaster to any single service provider.
 
-## BNYPay Service Network
+## Windype Service Network
 
-BNYPay Application Services are to be deployed on reputed cloud service providers and should concurrently run from two or more Availability Zones (AZs) of any given cloud service provider. Hence, even if one of the AZs goes down, the service will be able to continue to run without any issues. The goal is to achieve an uptime of 99.999 or better.
+Windype Application Services are to be deployed on reputed cloud service providers and should concurrently run from two or more Availability Zones (AZs) of any given cloud service provider. Hence, even if one of the AZs goes down, the service will be able to continue to run without any issues. The goal is to achieve an uptime of 99.999 or better.
 
 ## DR Testing
 
@@ -997,9 +997,9 @@ The Management has established rules for interacting and maintaining relationshi
 
 ## 2. Applicability and Users
 
-This document is applied to the entire ISMS scope, i.e. to all the suppliers and vendors of BNYPay who by virtue of the business relation with BNYPay has the ability to influence confidentiality, integrity and availability of BNYPay’s sensitive information.
+This document is applied to the entire ISMS scope, i.e. to all the suppliers and vendors of Windype who by virtue of the business relation with Windype has the ability to influence confidentiality, integrity and availability of Windype’s sensitive information.
 
-Users of this document are Admin & Procurement team or any person who will be responsible for Suppliers or Vendors in BNYPay.
+Users of this document are Admin & Procurement team or any person who will be responsible for Suppliers or Vendors in Windype.
 
 ## 3. Reference Documents
 
@@ -1012,7 +1012,7 @@ Users of this document are Admin & Procurement team or any person who will be re
 
 ### 3.1. Screening
 
-Management on its sole discretion has a right to decide whether it is necessary to perform a screening process before deciding to proceed with a particular supplier and extend the supplier relationship with BNYPay.
+Management on its sole discretion has a right to decide whether it is necessary to perform a screening process before deciding to proceed with a particular supplier and extend the supplier relationship with Windype.
 
 The following parameters shall be looked into, in the event the management decides to conduct a screening process for any suppliers.
 
@@ -1030,13 +1030,13 @@ This appendix conflates merchant onboarding with supplier contracting. For a pay
 **Suggested Addition**
 
 **Fourth Party Risk Management**
-Critical suppliers shall disclose material subcontractors that may access BNYPay information or environments.
+Critical suppliers shall disclose material subcontractors that may access Windype information or environments.
 
 **Right to Audit**
-BNYPay reserves the right to audit suppliers, request compliance evidence, and conduct security reviews where contractually permitted.
+Windype reserves the right to audit suppliers, request compliance evidence, and conduct security reviews where contractually permitted.
 
 **Security Breach Notification**
-Suppliers shall notify BNYPay of any security incident affecting BNYPay information within 24 hours of becoming aware of such incident.
+Suppliers shall notify Windype of any security incident affecting Windype information within 24 hours of becoming aware of such incident.
 
 associated with respect to the supplier relationship along with the directions to resolve the issues, in the event of any dispute and discrepancy.
 
@@ -1044,25 +1044,25 @@ The Vendor Agreement consists of various clause but not limited to Scope of work
 
 ### 3.3. Training and Awareness
 
-BNYPay shall intimate the Supplier about the necessary compliance from the Supplier’s end with respect to the Information security. In the event, BNYPay is of the opinion that Supplier should be given certain training with respect to the information security, BNYPay shall arrange an information security training program for the suppliers at the time of supplier onboarding.
+Windype shall intimate the Supplier about the necessary compliance from the Supplier’s end with respect to the Information security. In the event, Windype is of the opinion that Supplier should be given certain training with respect to the information security, Windype shall arrange an information security training program for the suppliers at the time of supplier onboarding.
 
 ### 3.4. Monitoring and Review
 
-BNYPay shall monitor Supplier’s activities to ensure that the level of services rendered to BNYPay matches to the level that Vender had agreed to deliver at the time of creating supplier relationship with BNYPay.
+Windype shall monitor Supplier’s activities to ensure that the level of services rendered to Windype matches to the level that Vender had agreed to deliver at the time of creating supplier relationship with Windype.
 
-BNYPay shall while monitoring the Supplier’s activity ensure to counter fight all the risks associated from Supplier’s end. In the event any security incident is observed, such shall be immediately reported to the Security department of BNYPay without any delay.
+Windype shall while monitoring the Supplier’s activity ensure to counter fight all the risks associated from Supplier’s end. In the event any security incident is observed, such shall be immediately reported to the Security department of Windype without any delay.
 
-BNYPay shall while monitoring the Supplier’s activity demand the compliances as agreed in the service agreement. This review should be done in accordance with the specific compliance requirements or annually, whichever is more frequent.
+Windype shall while monitoring the Supplier’s activity demand the compliances as agreed in the service agreement. This review should be done in accordance with the specific compliance requirements or annually, whichever is more frequent.
 
 ### 3.5. Changes or termination of Supplier Services
 
-In the event there are any changes that has to be made in the Vendor Agreement, both BNYPay and Supplier should decide and mutually agree upon it and such changes can be made in form of an addendum to the existing Agreement or in the event, BNYPay is of the opinion the changes cannot be collaborated under the Parent Agreement, upon mutual consent Parties can execute a separate Agreement or terminate the existing Agreement.
+In the event there are any changes that has to be made in the Vendor Agreement, both Windype and Supplier should decide and mutually agree upon it and such changes can be made in form of an addendum to the existing Agreement or in the event, Windype is of the opinion the changes cannot be collaborated under the Parent Agreement, upon mutual consent Parties can execute a separate Agreement or terminate the existing Agreement.
 
-In the event, BNYPay is not satisfied with the services from any of its vendor, BNYPay shall if required, share the feedback to the vendor with respect to the service delivered, specifying the improvements, reason or any such other suggestions and in the event BNYPay is further not satisfied with the services, BNYPay can terminate the service.
+In the event, Windype is not satisfied with the services from any of its vendor, Windype shall if required, share the feedback to the vendor with respect to the service delivered, specifying the improvements, reason or any such other suggestions and in the event Windype is further not satisfied with the services, Windype can terminate the service.
 
 ### 3.6. Removal of Access Rights/ Return of Assets
 
-Upon changes in supplier’s service or upon termination of supplier relationship with BNYPay, BNYPay shall ensure that any access rights given to the supplier or any of supplier’s employees, shall be taken back. In addition to that upon termination or change in service any equipment or software devices taken by BNYPay from the supplier, shall also be returned back to the supplier immediately.
+Upon changes in supplier’s service or upon termination of supplier relationship with Windype, Windype shall ensure that any access rights given to the supplier or any of supplier’s employees, shall be taken back. In addition to that upon termination or change in service any equipment or software devices taken by Windype from the supplier, shall also be returned back to the supplier immediately.
 
 ## (e) Managing Records kept on the Basis of This Document
 

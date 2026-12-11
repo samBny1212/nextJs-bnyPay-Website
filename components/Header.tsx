@@ -18,7 +18,7 @@ const MERCHANT_LINKS = [
 
 // "Pricing & commercials" (/pricing, icon "receipt") is intentionally hidden from this menu, as on the original site.
 const COMPANY_LINKS = [
-  { url: "/about", icon: "building", title: "About BNYPay", desc: "Who we are and what we do" },
+  { url: "/about", icon: "building", title: "About Windype", desc: "Who we are and what we do" },
   { url: "/contact", icon: "headset", title: "Contact & support", desc: "Sales enquiries and help for merchants" },
   { url: "/grievance-redressal", icon: "message", title: "Grievance redressal", desc: "Raise and escalate a complaint" },
   { url: "/compliance-governance", icon: "file-check", title: "Compliance & governance", desc: "AML, KYC, security and grievance framework" },
@@ -47,8 +47,8 @@ export function Header({ dashboardUrl }: { dashboardUrl: string }) {
   return (
     <header className="site-header" data-header="">
       <div className="container header-inner">
-        <Link className="brand" href="/" aria-label="BNYPay home">
-          <Logo width={143} height={30} eager />
+        <Link className="brand" href="/" aria-label="Windype home">
+          <Logo width={152} height={30} eager />
         </Link>
 
         <button className="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle="">
@@ -144,7 +144,7 @@ export function Header({ dashboardUrl }: { dashboardUrl: string }) {
           <div className="nav-actions">
             <a className="btn btn-secondary btn-sm" href={dashboardUrl} rel="noopener">
               <Icon name="login" className="icon--sm" /> Merchant login
-              <span className="sr-only">(opens the BNYPay dashboard)</span>
+              <span className="sr-only">(opens the Windype dashboard)</span>
             </a>
             <Link className="btn btn-glow btn-sm" href="/contact?topic=BecomeMerchant">
               Become a Merchant <Icon name="arrow-right" className="icon--sm icon--move" />

@@ -10,7 +10,7 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Pricing & Commercials";
 const DESCRIPTION =
-  "How BNYPay pricing works: per-transaction pricing, settlement options and volume-based pricing. Contact our sales team for a quote for your business.";
+  "How Windype pricing works: per-transaction pricing, settlement options and volume-based pricing. Contact our sales team for a quote for your business.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/pricing" });
 
@@ -54,7 +54,7 @@ const d = (n: number) => ({ "--d": n }) as CSSProperties;
 export default function PricingPage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/pricing", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/pricing", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Pricing & commercials"
         lead="Simple, transparent commercials for your business, agreed up front. Talk to our sales team for a quote."

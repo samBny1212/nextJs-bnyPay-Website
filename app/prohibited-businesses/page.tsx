@@ -8,7 +8,7 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Prohibited & Restricted Businesses";
 const DESCRIPTION =
-  "Business eligibility for BNYPay: how prohibited and restricted business categories work, and where the approved policy will be published.";
+  "Business eligibility for Windype: how prohibited and restricted business categories work, and where the approved policy will be published.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/prohibited-businesses" });
 
@@ -17,10 +17,10 @@ const d = (n: number) => ({ "--d": n }) as CSSProperties;
 export default function ProhibitedBusinessesPage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/prohibited-businesses", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/prohibited-businesses", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Prohibited & restricted businesses"
-        lead="Some business types cannot be supported by BNYPay, and others can be supported only after additional review or with conditions."
+        lead="Some business types cannot be supported by Windype, and others can be supported only after additional review or with conditions."
         eyebrow="Business eligibility"
         breadcrumbs={[{ label: "Business eligibility" }]}
         icon="ban"
@@ -80,7 +80,7 @@ export default function ProhibitedBusinessesPage() {
               </li>
               <li>
                 <Icon name="check-circle" />
-                <span>Each application is assessed against BNYPay&apos;s approved eligibility and risk policies.</span>
+                <span>Each application is assessed against Windype&apos;s approved eligibility and risk policies.</span>
               </li>
               <li>
                 <Icon name="check-circle" />

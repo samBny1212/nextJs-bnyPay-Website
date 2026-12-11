@@ -145,7 +145,7 @@ Allowing the right merchant is critical, and the payment aggregator must have fu
 
 The organisation is cognizant of the dubious nature of merchants (example restricted category merchant) who may approach it for availing payment services. The organisation has put in place robust operational and technology solutions to prevent such merchants from entering the system.
 
-The complete details of how a merchant will be sourced and onboarded is called in full detail in BNY Merchant Onboarding Policy.
+The complete details of how a merchant will be sourced and onboarded is called in full detail in Windype Merchant Onboarding Policy.
 
 ### Restricted Business
 
@@ -155,7 +155,7 @@ The Company has internally categorised few businesses as unacceptable/ restricte
 
 The Company shall undertake background and antecedent checks of the merchants to ensure that such merchants do not have any malafide intention of duping customers, do not sell fake/counterfeit / prohibited products, etc. The merchant’s website shall indicate the terms and conditions of the service and timeline for processing returns and refunds.
 
-The merchant onboarding process will have a registration process where a merchant will register on the BNY Pay platform using the online registration form available at <link under development> . In the online registration, merchants will be required to submit details about their business, including KYC details, contact details, business activity etc. The merchant risk team will undertake a risk assessment on the potential merchant’s business, including the business model, operations and history thereof.
+The merchant onboarding process will have a registration process where a merchant will register on the Windype platform using the online registration form available at <link under development> . In the online registration, merchants will be required to submit details about their business, including KYC details, contact details, business activity etc. The merchant risk team will undertake a risk assessment on the potential merchant’s business, including the business model, operations and history thereof.
 
 Such risk assessment will include verification of the
 
@@ -526,7 +526,7 @@ In the payments industry, cybersecurity and technical risks are among the most c
 ### 13. System Downtime and Service Level
 
 - Maintaining high overall system uptime is critical to ensuring business continuity, customer trust, and regulatory compliance, particularly for mission-critical platforms. Any system downtime—planned or unplanned—can result in financial losses, transaction failures, reputational damage, customer dissatisfaction, and potential regulatory or contractual penalties.
-- Downtime also increases operational risk by disrupting dependent systems, manual workarounds, and reconciliation processes, which may introduce errors or fraud risk. To manage these risks effectively, BNY has defined acceptable service levels through clearly articulated Service Level Agreements (SLAs) and Service Level Objectives (SLOs), specifying target availability, maximum allowable downtime, response times, and recovery parameters such as Recovery Time Objective (RTO) and Recovery Point Objective (RPO). These service levels are aligned with business criticality and customer impact, and are supported by redundancy, monitoring, incident response, and regular testing to ensure uptime targets are consistently met.
+- Downtime also increases operational risk by disrupting dependent systems, manual workarounds, and reconciliation processes, which may introduce errors or fraud risk. To manage these risks effectively, Windype has defined acceptable service levels through clearly articulated Service Level Agreements (SLAs) and Service Level Objectives (SLOs), specifying target availability, maximum allowable downtime, response times, and recovery parameters such as Recovery Time Objective (RTO) and Recovery Point Objective (RPO). These service levels are aligned with business criticality and customer impact, and are supported by redundancy, monitoring, incident response, and regular testing to ensure uptime targets are consistently met.
 
 The overall system is targeted to be maintained at an overall availability rate of 99.99%
 

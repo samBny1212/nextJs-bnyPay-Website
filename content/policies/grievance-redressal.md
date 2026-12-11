@@ -110,7 +110,7 @@ In the event of an unauthorized or fraudulent transaction, the following measure
 The Grievance Redressal Policy is made accessible through the following:
 
 - Website Display: Published under the “Grievance Redressal” section on www.bnypay.in.
-- Mobile App: Available in the “Support” section of the Bnypay mobile app.
+- Mobile App: Available in the “Support” section of the Windype mobile app.
 - Customer Support Training: Customer service representatives are trained to explain the grievance process to customers effectively.
 
 # 7. Compliance with RBI Guidelines

@@ -241,7 +241,7 @@ export function ContactForm({ initialTopic }: { initialTopic: string }) {
               defaultChecked={v.Consent}
             />
             <span>
-              I agree that BNYPay may use these details to respond to my enquiry, as described in the <Link href="/policies/privacy-policy">Privacy Policy</Link>.
+              I agree that Windype may use these details to respond to my enquiry, as described in the <Link href="/policies/privacy-policy">Privacy Policy</Link>.
               <span className="req" aria-hidden="true">*</span>
             </span>
           </label>

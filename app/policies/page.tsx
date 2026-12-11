@@ -10,7 +10,7 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Compliance & policies";
 const DESCRIPTION =
-  "BNYPay's merchant, privacy, refund, grievance, eligibility and security policies, and their current review status.";
+  "Windype's merchant, privacy, refund, grievance, eligibility and security policies, and their current review status.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/policies" });
 
@@ -19,7 +19,7 @@ export default function PoliciesPage() {
     <>
       <JsonLd
         data={{
-          ...webPageJsonLd({ path: "/policies", name: `${TITLE} | BNYPay`, description: DESCRIPTION, type: "CollectionPage" }),
+          ...webPageJsonLd({ path: "/policies", name: `${TITLE} | Windype`, description: DESCRIPTION, type: "CollectionPage" }),
           mainEntity: {
             "@type": "ItemList",
             itemListElement: Policies.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.title, url: absoluteUrl(policyUrl(p)) })),
@@ -28,7 +28,7 @@ export default function PoliciesPage() {
       />
       <PageHero
         title="Compliance & policies"
-        lead="The policies that govern how BNYPay onboards merchants, handles data, resolves complaints and keeps its platform secure."
+        lead="The policies that govern how Windype onboards merchants, handles data, resolves complaints and keeps its platform secure."
         eyebrow="Company"
         breadcrumbs={[{ label: "Compliance & policies" }]}
         icon="scale"

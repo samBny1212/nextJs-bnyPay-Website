@@ -9,7 +9,7 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Trust, Risk & Security";
 const DESCRIPTION =
-  "How BNYPay approaches merchant due diligence, KYC/KYB, fraud risk management, transaction monitoring, ongoing merchant monitoring and information security.";
+  "How Windype approaches merchant due diligence, KYC/KYB, fraud risk management, transaction monitoring, ongoing merchant monitoring and information security.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/trust-and-security" });
 
@@ -18,7 +18,7 @@ const H2_STYLE = { fontSize: "clamp(1.375rem,1.2rem + .8vw,1.75rem)" };
 export default function TrustAndSecurityPage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/trust-and-security", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/trust-and-security", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Trust, risk & security"
         lead="Checks start before a merchant goes live and continue afterwards, to protect merchants, their customers and the wider payment ecosystem."
@@ -52,7 +52,7 @@ export default function TrustAndSecurityPage() {
                     <p className="small">Security certifications and standards are shown here only after they have been confirmed. </p>
                     <div className="card__footer">
                       <Link className="link-arrow" href="/security">
-                        Security at BNYPay <Icon name="arrow-right" className="icon--sm" />
+                        Security at Windype <Icon name="arrow-right" className="icon--sm" />
                       </Link>
                     </div>
                   </>
@@ -79,7 +79,7 @@ export default function TrustAndSecurityPage() {
             <section className="card card--flat" id="report" aria-labelledby="report-title" data-reveal="">
               <span className="icon-tile icon-tile--violet"><Icon name="search" /></span>
               <h2 id="report-title" style={H2_STYLE}>Report a security vulnerability</h2>
-              <p>If you believe you&apos;ve found a security issue in a BNYPay system, please follow our responsible disclosure process.</p>
+              <p>If you believe you&apos;ve found a security issue in a Windype system, please follow our responsible disclosure process.</p>
               <div className="card__footer">
                 <Link className="link-arrow" href="/policies/responsible-disclosure">
                   Security &amp; Responsible Disclosure <Icon name="arrow-right" className="icon--sm" />

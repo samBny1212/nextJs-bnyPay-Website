@@ -13,7 +13,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ code: string }> }): Promise<Metadata> {
   const { title } = errorText(Number((await params).code));
-  return { title: { absolute: `${title} | BNYPay` }, robots: { index: false, follow: false } };
+  return { title: { absolute: `${title} | Windype` }, robots: { index: false, follow: false } };
 }
 
 export default async function StatusCodePage({ params }: { params: Promise<{ code: string }> }) {

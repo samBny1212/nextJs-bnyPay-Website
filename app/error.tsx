@@ -7,7 +7,7 @@ import { ErrorPage } from "@/components/ErrorPage";
 export default function Error({ error }: { error: Error & { digest?: string } }) {
   useEffect(() => {
     console.error(error);
-    document.title = "Something went wrong | BNYPay";
+    document.title = "Something went wrong | Windype";
   }, [error]);
   return <ErrorPage code={500} reference={error.digest} />;
 }

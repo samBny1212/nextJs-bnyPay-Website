@@ -1,5 +1,5 @@
 /*
- * BNYPay site interactions — a port of BNYPay.Web/wwwroot/js/site.js.
+ * Windype site interactions — a port of BNYPay.Web/wwwroot/js/site.js.
  * Each component is optional and only runs when its markup is present. Content stays usable without JavaScript.
  *
  * The original script ran once per full page load. Here the app uses client-side navigation, so:

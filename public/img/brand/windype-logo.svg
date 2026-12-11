@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="158" viewBox="0 0 800 158">
+  <title>Windype</title>
+  <polygon points="40,6 132,79 40,152" fill="#1ED5C9"/>
+  <polygon points="6,6 100,79 6,152" fill="#2F5598"/>
+  <text x="150" y="122" textLength="640" lengthAdjust="spacingAndGlyphs" font-family="'Segoe UI', 'Open Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="148"><tspan fill="#2F5598">Wind</tspan><tspan fill="#1ED5C9">ype</tspan></text>
+</svg>

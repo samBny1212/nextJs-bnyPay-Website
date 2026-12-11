@@ -9,14 +9,14 @@ import { pageMetadata, webPageJsonLd } from "@/lib/seo";
 
 const TITLE = "Before You Apply";
 const DESCRIPTION =
-  "A checklist of business details, website information, customer policies and KYC/KYB documents to prepare before applying to become a BNYPay merchant.";
+  "A checklist of business details, website information, customer policies and KYC/KYB documents to prepare before applying to become a Windype merchant.";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: "/before-you-apply" });
 
 export default function BeforeYouApplyPage() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ path: "/before-you-apply", name: `${TITLE} | BNYPay`, description: DESCRIPTION })} />
+      <JsonLd data={webPageJsonLd({ path: "/before-you-apply", name: `${TITLE} | Windype`, description: DESCRIPTION })} />
       <PageHero
         title="Before you apply"
         lead="Use this checklist to gather what most businesses are asked for during onboarding. Requirements vary by business, so treat it as a starting point."

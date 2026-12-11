@@ -33,9 +33,9 @@ const HEAD_SCRIPT = `(function () {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.baseUrl),
-  title: { default: DEFAULT_TITLE, template: "%s | BNYPay" },
+  title: { default: DEFAULT_TITLE, template: "%s | Windype" },
   description: DEFAULT_DESCRIPTION,
-  applicationName: "BNYPay",
+  applicationName: "Windype",
   icons: {
     icon: [{ url: "/img/brand/icon-32.png", sizes: "32x32", type: "image/png" }],
     apple: [{ url: "/img/brand/icon-180.png" }],
